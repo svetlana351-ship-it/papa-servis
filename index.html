@@ -137,9 +137,11 @@
   .tag__stamp { display: inline-block; font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-xs); letter-spacing: .06em; text-transform: uppercase; color: var(--stamp); padding: .1em .45em; border: 1.5px solid var(--stamp); border-radius: 3px; outline: 1px solid var(--stamp); outline-offset: 2px; transform: rotate(-5deg); opacity: .9; margin-bottom: .15rem; }
   @media (max-width: 1100px) { .tag { right: var(--v-gutter); } }
   @media (max-width: 860px) {
-    .hero__photo { inset: auto 0 0 0; height: 44%; }
+    .hero__photo { inset: auto 0 0 0; height: 38%; }
+    .hero__photo::after { content: ""; position: absolute; inset: 0 0 auto 0; height: 72px; background: linear-gradient(to bottom, var(--hero-dark), transparent); pointer-events: none; }
     .hero__photo img { width: 100%; height: 100%; left: 0; top: 0; object-position: 50% 28%; }
     .hero__veil { background: linear-gradient(to bottom, #121016 0%, #121016 38%, rgb(18 16 22 / .82) 50%, transparent 72%); }
+    .hero__tel { align-self: center; padding: .5em .9em; border-radius: 6px; background: rgb(18 16 22 / .9); }
     .tag { display: none; }
     .v-page .hero__copy { top: 5.25rem; bottom: auto; max-width: none; }
     .hero__copy .v-display { font-size: var(--v-t-2xl); max-width: none; }
@@ -423,7 +425,7 @@
   }
   /* короткий телефон: подзаголовок не прячем, фото уводим ниже текста */
   @media (max-width: 860px) and (max-height: 720px) {
-    .hero__photo { height: 35%; }
+    .hero__photo { height: 32%; }
     .hero__copy .v-lede { display: block; font-size: .95rem; line-height: 1.45; margin-top: var(--v-3); }
     .hero__copy .v-display { font-size: clamp(1.8rem, 7.2vw, 2.1rem); }
     .hero__cta { margin-top: var(--v-4); }
